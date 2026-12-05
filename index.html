@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DEV QUEST</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js" integrity="sha384-52qrr4g2otI6DO3GY9aVkrMvpcIQmZsUFXzMF3SqV/x7cWDxfdXmNBaNj1lio1MV" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+ <nav class="side" id="side" aria-label="Navegação"></nav>
+ <main id="main"><p class="mute">Carregando DEV QUEST…</p></main>
+</div>
+<div id="modal" class="modal" hidden role="dialog" aria-modal="true"><div class="sheet" id="sheet"></div></div>
+<div id="auth" hidden></div>
+<div id="toasts" aria-live="polite"></div>
+<div id="lvl" hidden><div class="in"><div class="mute" style="font:600 18px 'Chakra Petch',sans-serif">VOCÊ SUBIU DE NÍVEL</div><div class="big" id="lvlN">2</div><p class="mute">Continue no seu ritmo.</p></div></div>
+<div id="tbar" hidden></div>
+<!-- A ordem importa: cada arquivo usa o que os anteriores definiram -->
+<script src="js/utils.js"></script>
+<script src="js/content.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/game.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/views.js"></script>
+<script src="js/events.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
